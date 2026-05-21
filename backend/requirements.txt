@@ -1,0 +1,35 @@
+# Core
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+
+# Database
+sqlalchemy==2.0.36
+aiosqlite==0.20.0
+greenlet>=3.0.0
+
+# LLM
+litellm>=1.55.0
+
+# Data Sources
+yfinance>=0.2.40
+pandas>=2.2.0
+feedparser>=6.0.0
+praw>=7.7.0
+httpx>=0.23.0,<0.28.0
+fredapi>=0.5.0
+
+# Technical Analysis
+ta==0.11.0
+
+# Scheduling
+apscheduler==3.10.4
+
+# Templates
+jinja2==3.1.5
+
+# Utilities
+python-multipart==0.0.20
+websockets==14.1
+numpy==2.2.1
